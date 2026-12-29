@@ -11,5 +11,6 @@ reverse = reverse*10+rem;
 num = num/10;
 }
 printf("reversed number = %d",reverse);
+printf("[program ended"\n);
 return 0;
 }
